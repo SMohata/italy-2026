@@ -1,0 +1,4 @@
+# Plaintext source — NEVER commit (contains decrypted itinerary + would defeat encryption)
+index.source.html
+node_modules/
+encrypt.js
